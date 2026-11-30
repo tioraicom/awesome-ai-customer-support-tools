@@ -81,6 +81,7 @@ The channel customers still use when the answer matters.
 The article the answer comes from, and whether anyone can find it.
 
 - **[Document360](https://document360.com/)** — Versioned documentation with a workflow, aimed at products that ship releases. `Paid` `Web` `API`
+- **[DocsAlot](https://docsalot.dev/)** – Provides AI-powered answers from product documentation and tracks reader questions to identify content gaps. `Paid` `Web`
 - **[Guru](https://www.getguru.com/)** — Surfaces the card inside the tool an agent is already in, and expires it when it goes stale. `Freemium` `Web` `Browser Extension`
 - **[Helpjuice](https://www.helpjuice.com/)** — Analytics on what was searched and not found, which is the list of articles to write next. `Paid` `Web` `API`
 - **[Stonly](https://www.stonly.com/)** — Step-by-step guides rather than articles, which resolve where a wall of text does not. `Paid` `Web`
