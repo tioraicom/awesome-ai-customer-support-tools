@@ -112,6 +112,7 @@ What one or two people can run without a support platform.
 - **[Crisp](https://www.crisp.chat/)** — Chat, inbox, and a help centre on a tier a pre-revenue company can stay on. `Freemium` `Web` `iOS` `Android`
 - **[HelpCrunch](https://helpcrunch.com/)** — Chat, email, and a knowledge base bundled at one low per-seat price. `Paid` `Web` `iOS` `Android`
 - **[Pylon](https://www.pylon.com/)** — Runs support in the Slack channel a business customer already talks to you in. `Paid` `Web` `API`
+- **[QuatroChat](https://quatrochat.com/)** — AI chatbot with live chat and a shared team inbox for websites and online shops, answering from the site's own pages. `Freemium` `Web`
 - **[Re:amaze](https://reamaze.com/)** — One inbox over chat, email, and social at a price a store under fifty tickets a day pays. `Paid` `Web` `API`
 - **[Tidio](https://www.tidio.com/)** — Automated replies with a free tier, aimed at a site that has never had support software. `Freemium` `Web` `iOS` `Android`
 - **[Zoho Desk](https://www.zoho.com/desk/)** — A free tier for three agents, and a suite around it if the company outgrows the tier. `Freemium` `Web` `iOS` `Android` `API`

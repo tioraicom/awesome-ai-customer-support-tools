@@ -122,6 +122,7 @@
 - **[Crisp](https://www.crisp.chat/)** — دردشة وصندوق ومركز مساعدة بخطة تبقى عليها شركة بلا إيرادات. `Freemium` `Web` `iOS` `Android`
 - **[HelpCrunch](https://helpcrunch.com/)** — دردشة وبريد وقاعدة معرفة في حزمة واحدة بسعر منخفض لكل مقعد. `Paid` `Web` `iOS` `Android`
 - **[Pylon](https://www.pylon.com/)** — يدير الدعم في قناة سلاك التي يحادثك فيها عميل الأعمال أصلًا. `Paid` `Web` `API`
+- **[QuatroChat](https://quatrochat.com/)** — روبوت دردشة بالذكاء الاصطناعي مع دردشة مباشرة وصندوق وارد مشترك للفريق للمواقع والمتاجر الإلكترونية، يجيب من صفحات الموقع نفسه. `Freemium` `Web`
 - **[Re:amaze](https://reamaze.com/)** — صندوق واحد للدردشة والبريد والشبكات بسعر يدفعه متجر دون خمسين تذكرة يوميًا. `Paid` `Web` `API`
 - **[Tidio](https://www.tidio.com/)** — ردود آلية بخطة مجانية، موجَّهة لموقع لم يملك برمجية دعم قط. `Freemium` `Web` `iOS` `Android`
 - **[Zoho Desk](https://www.zoho.com/desk/)** — خطة مجانية لثلاثة موظفين، ومجموعة متكاملة حولها إن تجاوزت الشركة الخطة. `Freemium` `Web` `iOS` `Android` `API`
